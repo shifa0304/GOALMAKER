@@ -1,0 +1,44 @@
+<!-- Paste this section inside your existing Health & Fitness section in index.html -->
+<section id="health-story" class="story-card">
+  <img src="health-story-image.png" alt="A peaceful sunrise symbolising small healthy habits" class="story-image">
+  <div class="story-content">
+    <p class="story-category">HEALTH &amp; FITNESS</p>
+    <h2>The Power of Small Steps</h2>
+    <h3>சிறிய மாற்றத்தின் பெரிய சக்தி</h3>
+    <div id="healthTamilStory">
+      <p>ஒரு சிறிய கிராமத்தில் நிலா என்ற பெண் வாழ்ந்து வந்தாள். ஆரோக்கியமான வாழ்க்கை வாழ வேண்டும் என்பது அவளுடைய ஆசை. ஆனால், எல்லாவற்றையும் ஒரே நாளில் மாற்றிவிட வேண்டும் என்று நினைத்தாள்.</p>
+      <p>முதல் நாளிலேயே பல புதிய பழக்கங்களைத் தொடங்கினாள். சில நாட்களிலேயே சோர்வடைந்து அவற்றை நிறுத்திவிட்டாள். அப்போது அவளுடைய பாட்டி ஒரு சிறிய செடியைக் காட்டி, “இந்தச் செடி ஒரே நாளில் வளரவில்லை. தினமும் கொஞ்சம் தண்ணீர் ஊற்றியதால்தான் வளர்ந்தது” என்றார்.</p>
+      <p>அந்த வார்த்தைகள் நிலாவுக்கு ஒரு புதிய புரிதலைக் கொடுத்தன. அன்றிலிருந்து தினமும் சிறிது நேரம் நடப்பது, போதுமான ஓய்வு எடுப்பது, சத்தான உணவைத் தேர்ந்தெடுப்பது போன்ற எளிய பழக்கங்களைத் தொடர்ந்து செய்தாள்.</p>
+      <p>நாட்கள் கடந்தன. அவளுடைய வாழ்க்கையில் நல்ல மாற்றங்கள் உருவாகின. பெரிய மாற்றம் ஒரே நாளில் வரவில்லை; தினமும் செய்த சிறிய முயற்சிகளால் வந்தது என்பதை நிலா புரிந்துகொண்டாள்.</p>
+    </div>
+    <p class="story-moral"><strong>கதையின் கருத்து:</strong> பெரிய மாற்றங்களுக்கு அவசரம் தேவையில்லை. தொடர்ந்து செய்யப்படும் சிறிய முயற்சிகளே முன்னேற்றத்தை உருவாக்கும்.</p>
+    <button type="button" onclick="playHealthStory()">▶ Listen in Tamil</button>
+    <button type="button" onclick="speechSynthesis.cancel()">■ Stop</button>
+  </div>
+</section>
+
+<style>
+.story-card{max-width:900px;margin:24px auto;padding:18px;border-radius:18px;background:#101b35;color:#fff;font-family:Arial,sans-serif}
+.story-image{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:14px}
+.story-content{padding:8px 4px;line-height:1.8}
+.story-category{color:#f5c542;font-weight:bold;letter-spacing:1px}
+.story-content h2{margin:4px 0;color:#f5c542}
+.story-content h3{margin:4px 0 16px}
+.story-moral{padding:12px;background:#1d2b4b;border-radius:10px}
+.story-content button{margin:6px 8px 0 0;padding:11px 16px;border:0;border-radius:22px;background:#f5c542;color:#101b35;font-weight:bold}
+</style>
+
+<script>
+function playHealthStory(){
+  if (!("speechSynthesis" in window)) {
+    alert("Tamil voice playback is not supported in this browser.");
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const text = document.getElementById("healthTamilStory").innerText;
+  const speech = new SpeechSynthesisUtterance(text);
+  speech.lang = "ta-IN";
+  speech.rate = 0.9;
+  window.speechSynthesis.speak(speech);
+}
+</script>
