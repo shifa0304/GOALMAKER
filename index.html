@@ -3,100 +3,139 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GOALMAKER | Grow With Purpose</title>
+<meta name="description" content="GOALMAKER — small stories, big changes. Tamil motivational stories for health, entrepreneurship and daily life.">
+<title>GOALMAKER | Dream • Learn • Achieve</title>
 <style>
-:root{--bg:#071321;--panel:#102236;--lime:#b8ff43;--text:#f4f7fb;--muted:#a8b5c5}
-*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-header{max-width:1100px;margin:auto;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px}
-.logo{font-weight:900;letter-spacing:2px}.logo span{color:var(--lime)}
-nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
-main{max-width:1100px;margin:auto;padding:25px 6% 70px}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:50px 0 65px}
-.kicker{color:var(--lime);font-size:12px;font-weight:bold;letter-spacing:2px}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin:16px 0}
-h1 span{color:var(--lime)} .intro{color:var(--muted);max-width:540px}
-.hero-card{background:linear-gradient(145deg,#172e43,#0c1a2b);border:1px solid #24384a;border-radius:22px;padding:30px}
-.hero-card strong{font-size:42px;color:var(--lime)}
-.hero-card p{font-size:18px;font-weight:bold}
-section{padding:24px 0 35px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap}
-h2{font-size:30px;margin:8px 0}.muted{color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
-.card{background:var(--panel);border:1px solid #24384a;border-radius:16px;padding:22px}
-.card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}
-.story{margin-top:24px;background:#102236;border:1px solid #2a4054;border-radius:20px;padding:clamp(20px,4vw,34px)}
-.story-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.tag{color:var(--lime);font-size:12px;font-weight:bold;letter-spacing:1px}
-.story h3{font-size:27px;margin:12px 0 5px}
-.story-text{color:#e4eaf1;white-space:pre-line}
-button{border:0;border-radius:30px;padding:12px 19px;background:var(--lime);color:#071321;font-weight:bold;cursor:pointer}
-button.secondary{background:transparent;color:var(--lime);border:1px solid #63852e}
-footer{border-top:1px solid #24384a;color:var(--muted);text-align:center;padding:24px;font-size:13px}
-@media(max-width:700px){header{align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}.hero{grid-template-columns:1fr;padding-top:30px}.cards{grid-template-columns:1fr}h1{font-size:48px}}
+:root{--bg:#090d18;--panel:#151b2b;--gold:#e8b75e;--muted:#c6cada;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 75% 5%,#26334a 0,#101727 35%,var(--bg) 75%);color:var(--white);font-family:Arial,"Noto Sans Tamil",sans-serif;line-height:1.65}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 6%;border-bottom:1px solid #ffffff18;position:sticky;top:0;background:#090d18eF;backdrop-filter:blur(12px);z-index:5}
+.brand{font-weight:900;font-size:clamp(22px,4vw,32px);letter-spacing:1px}.brand span{color:var(--gold)}.tag{font-size:12px;color:var(--muted);letter-spacing:2px}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#eee;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+.hero{padding:78px 7% 58px;min-height:350px;background:linear-gradient(90deg,#090d18 0%,#090d18dd 42%,#090d1830 100%),radial-gradient(ellipse at 78% 50%,#bd875c88,transparent 48%)}
+.hero h1{font-family:Georgia,serif;font-size:clamp(40px,7vw,72px);line-height:1.08;max-width:720px;margin:0 0 16px}.hero h1 em{color:var(--gold)}.hero p{color:var(--muted);font-size:18px;margin:0}
+main{padding:25px 6% 70px}.intro{text-align:center;margin:10px auto 35px;max-width:700px}.intro h2{font-size:30px;margin-bottom:5px}.intro p{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.card{background:linear-gradient(160deg,#202a40,#121827 75%);border:1px solid #ffffff25;border-radius:20px;overflow:hidden;box-shadow:0 16px 40px #0005;display:flex;flex-direction:column}
+.art{height:185px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.art svg{width:100%;height:100%}.art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#121827 0%,transparent 50%)}
+.content{padding:22px;display:flex;flex-direction:column;flex:1}.category{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}.content h3{font-family:Georgia,serif;font-size:25px;line-height:1.2;margin:8px 0}.subtitle{color:#cbd1df;font-size:14px;margin:0 0 14px}.story{color:#f1f1f5;font-size:15px;white-space:pre-line}.moral{border-left:3px solid var(--gold);padding:9px 12px;background:#ffffff0b;color:#f5dba9;margin:15px 0;font-size:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:15px}
+button{border:0;border-radius:30px;padding:11px 16px;font-weight:bold;cursor:pointer;font-size:14px}.listen{background:var(--gold);color:#17120a}.stop{background:#ffffff18;color:white;border:1px solid #ffffff40}.hint{font-size:12px;color:#aeb6c8;margin-top:9px}
+footer{text-align:center;padding:35px 15px;border-top:1px solid #ffffff20;color:#d5d8e2}footer strong{color:var(--gold);letter-spacing:2px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:620px){header{align-items:flex-start;flex-direction:column;padding:16px 5%}nav{gap:14px}.hero{padding:55px 6%}.grid{grid-template-columns:1fr}.art{height:205px}.content{padding:19px}}
 </style>
 </head>
 <body>
 <header>
-  <div class="logo">GOAL<span>MAKER</span></div>
-  <nav><a href="#explore">Explore</a><a href="#stories">Stories</a><a href="#about">About</a></nav>
+  <div><div class="brand">GOAL<span>MAKER</span></div><div class="tag">DREAM • LEARN • ACHIEVE</div></div>
+  <nav><a href="#home">Home</a><a href="#stories">Stories</a><a href="#about">About</a></nav>
 </header>
-<main>
-  <div class="hero">
-    <div>
-      <div class="kicker">A LITTLE PROGRESS. EVERY DAY.</div>
-      <h1>MAKE IT<br><span>HAPPEN.</span></h1>
-      <p class="intro">Ideas, stories and simple lessons to help you move forward — in health, business and everyday life.</p>
-      <a href="#explore"><button>Explore topics</button></a>
-      <a href="#stories"><button class="secondary">Read a story</button></a>
-    </div>
-    <div class="hero-card"><strong>GM.</strong><p>“Your next chapter starts with one small step.”</p><small class="muted">GOALMAKER · GROW WITH PURPOSE</small></div>
+<section class="hero" id="home">
+  <h1>Small Stories...<br><em>Big Changes.</em></h1>
+  <p>Get inspired. Stay motivated. Grow with GOALMAKER.</p>
+</section>
+<main id="stories">
+  <div class="intro"><h2>Stories That Move You Forward</h2><p>Three little stories. Three powerful reminders. Listen in Tamil.</p></div>
+  <div class="grid">
+    <article class="card">
+      <div class="art">
+        <svg viewBox="0 0 500 250" role="img" aria-label="A small green seedling growing in sunlight">
+          <defs><linearGradient id="hbg" x2="0" y2="1"><stop stop-color="#668d88"/><stop offset="1" stop-color="#182d35"/></linearGradient></defs>
+          <rect width="500" height="250" fill="url(#hbg)"/><circle cx="385" cy="55" r="35" fill="#f8d58b" opacity=".9"/>
+          <path d="M0 205 Q120 170 250 205 T500 200 V250 H0" fill="#263e32"/>
+          <path d="M250 212 Q248 165 255 118" stroke="#9bd18b" stroke-width="8" fill="none"/>
+          <path d="M254 155 Q185 95 150 132 Q175 185 254 155" fill="#8fce82"/>
+          <path d="M254 135 Q280 60 350 78 Q345 140 254 135" fill="#b4e29b"/>
+          <path d="M210 215 Q250 200 292 215" stroke="#d4a56b" stroke-width="5" fill="none"/>
+        </svg>
+      </div>
+      <div class="content">
+        <div class="category">Health &amp; Fitness</div><h3>The Power of Small Steps</h3><p class="subtitle">சிறிய மாற்றத்தின் பெரிய சக்தி</p>
+        <div class="story" id="story1">ஒரு சிறிய கிராமத்தில் நிலா என்ற பெண் வாழ்ந்து வந்தாள். அவளுக்கு ஆரோக்கியமான வாழ்க்கை வாழ வேண்டும் என்ற ஆசை இருந்தது. ஆனால், எல்லாவற்றையும் ஒரே நாளில் மாற்றிவிட வேண்டும் என்று நினைத்தாள்.
+
+முதல் நாளே பல புதிய பழக்கங்களைத் தொடங்கினாள். சில நாட்களிலேயே சோர்வடைந்து அவற்றை நிறுத்திவிட்டாள்.
+
+ஒருநாள் அவளுடைய பாட்டி ஒரு சிறிய செடியைக் காட்டி, “இந்தச் செடி ஒரே நாளில் வளரவில்லை. தினமும் கொஞ்சம் தண்ணீர் ஊற்றியதால்தான் வளர்ந்தது” என்றார்.
+
+அந்த வார்த்தைகள் நிலாவுக்கு ஒரு புதிய புரிதலைக் கொடுத்தன. அன்றிலிருந்து தினமும் சிறிது நேரம் நடப்பது, போதுமான ஓய்வு எடுப்பது, சத்தான உணவைத் தேர்ந்தெடுப்பது என்று எளிய பழக்கங்களைத் தொடங்கினாள்.
+
+நாட்கள் கடந்தன. அவளுடைய வாழ்க்கையில் நல்ல மாற்றங்கள் உருவாகின. பெரிய மாற்றம் என்பது ஒரே நாளில் நடப்பதில்லை; தினமும் செய்யும் சிறிய முயற்சிகளில்தான் அது தொடங்குகிறது என்பதை நிலா புரிந்துகொண்டாள்.</div>
+        <div class="moral"><b>Takeaway:</b> பெரிய மாற்றங்கள், சிறிய பழக்கங்களிலிருந்து தொடங்குகின்றன.</div>
+        <div class="actions"><button class="listen" onclick="speakStory('story1')">▶ Listen in Tamil</button><button class="stop" onclick="stopVoice()">■ Stop</button></div><div class="hint">Tamil voice availability depends on your browser/device.</div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="art">
+        <svg viewBox="0 0 500 250" role="img" aria-label="A young entrepreneur planning a small business">
+          <defs><linearGradient id="bbg" x2="1" y2="1"><stop stop-color="#bd8b61"/><stop offset="1" stop-color="#28364d"/></linearGradient></defs>
+          <rect width="500" height="250" fill="url(#bbg)"/><rect x="75" y="52" width="350" height="150" rx="12" fill="#172235" stroke="#e5bd78" stroke-width="3"/>
+          <rect x="100" y="75" width="300" height="105" rx="5" fill="#273b50"/>
+          <path d="M130 145 L180 112 L220 130 L285 88 L360 120" fill="none" stroke="#e9c27b" stroke-width="6"/>
+          <circle cx="180" cy="112" r="7" fill="#f5dca7"/><circle cx="285" cy="88" r="7" fill="#f5dca7"/>
+          <path d="M55 210 H445" stroke="#e6bd7b" stroke-width="9" stroke-linecap="round"/>
+          <rect x="210" y="200" width="80" height="10" rx="5" fill="#e6bd7b"/>
+        </svg>
+      </div>
+      <div class="content">
+        <div class="category">Business &amp; Entrepreneurship</div><h3>The First Customer</h3><p class="subtitle">முதல் வாடிக்கையாளர்</p>
+        <div class="story" id="story2">ஆதவன் என்ற இளைஞனுக்கு சொந்தமாக ஒரு தொழில் தொடங்க வேண்டும் என்ற கனவு இருந்தது. ஆனால் அவனிடம் பெரிய முதலீடும் அனுபவமும் இல்லை.
+
+“பணம் இல்லாமல் எப்படி தொழில் தொடங்குவது?” என்று அவன் அடிக்கடி யோசித்தான்.
+
+ஒருநாள் அருகிலிருந்த கடைக்காரரிடம், “உங்கள் கடையில் எந்த வேலையைச் செய்தால் உங்களுக்கு நேரம் மிச்சமாகும்?” என்று கேட்டான்.
+
+கடைக்காரர் பொருட்களின் பட்டியலை ஒழுங்குபடுத்த உதவி கேட்டார். ஆதவன் கவனமாக அந்த வேலையைச் செய்து கொடுத்தான். கடைக்காரர் அவனுடைய உழைப்புக்காக முதல் சிறிய தொகையை வழங்கினார்.
+
+அது பெரிய வருமானம் இல்லை. ஆனால் ஆதவனுக்கு அது ஒரு பெரிய நம்பிக்கையைக் கொடுத்தது. அடுத்த கடையிலும் இதேபோல் உதவி செய்தான். மெதுவாக அவனுடைய சேவையைப் பற்றி மற்றவர்களும் அறிந்துகொண்டார்கள்.
+
+ஒரு நல்ல தொழில் பெரிய அலுவலகத்தில் தொடங்க வேண்டியதில்லை. ஒருவரின் உண்மையான தேவையைப் புரிந்துகொண்டு, அதற்கான பயனுள்ள தீர்வை வழங்குவதில்தான் தொடங்குகிறது என்பதை ஆதவன் கற்றுக்கொண்டான்.</div>
+        <div class="moral"><b>Takeaway:</b> ஒரு தொழிலின் முதல் படி, மக்களின் தேவையைப் புரிந்துகொள்வது.</div>
+        <div class="actions"><button class="listen" onclick="speakStory('story2')">▶ Listen in Tamil</button><button class="stop" onclick="stopVoice()">■ Stop</button></div><div class="hint">Tamil voice availability depends on your browser/device.</div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="art">
+        <svg viewBox="0 0 500 250" role="img" aria-label="A notebook open on a desk in the morning light">
+          <defs><linearGradient id="dbg" x2="0" y2="1"><stop stop-color="#b88e8c"/><stop offset="1" stop-color="#34324a"/></linearGradient></defs>
+          <rect width="500" height="250" fill="url(#dbg)"/><circle cx="390" cy="48" r="45" fill="#f6d9a0" opacity=".8"/>
+          <path d="M0 195 Q250 160 500 195 V250 H0" fill="#4c3d42"/>
+          <path d="M115 80 Q250 55 385 80 L370 205 Q250 185 130 205 Z" fill="#f3e7d0" stroke="#d3b98e" stroke-width="4"/>
+          <path d="M250 73 V194" stroke="#b89d7d" stroke-width="4"/>
+          <g stroke="#9e9b91" stroke-width="3"><path d="M150 112 H225 M150 137 H225 M150 162 H225 M275 112 H350 M275 137 H350 M275 162 H350"/></g>
+          <path d="M160 96 l10 8 18 -20" fill="none" stroke="#7c9b70" stroke-width="5"/>
+        </svg>
+      </div>
+      <div class="content">
+        <div class="category">Daily Lifestyle</div><h3>The Page She Started Today</h3><p class="subtitle">இன்று தொடங்கிய புதிய பக்கம்</p>
+        <div class="story" id="story3">மீரா என்ற மாணவி பல கனவுகளைக் கொண்டிருந்தாள். ஆனால் ஒவ்வொரு நாளும், “நாளை முதல் சரியாகத் தொடங்குவேன்” என்று சொல்லிக்கொண்டே இருந்தாள்.
+
+ஒருநாள் அவளுடைய ஆசிரியர் ஒரு வெற்றுப் புத்தகத்தைக் கொடுத்து, “உன் வாழ்க்கையின் அடுத்த பக்கத்தில் இன்று என்ன எழுதப் போகிறாய்?” என்று கேட்டார்.
+
+மீரா முதலில் யோசித்தாள். பிறகு அந்தப் பக்கத்தில், “இன்று நான் முடிக்க வேண்டிய ஒரு சிறிய வேலையை முடிப்பேன்” என்று எழுதினாள்.
+
+அன்று அவள் தனது படிப்பைச் சிறிது நேரம் கவனமாகப் படித்தாள். மறுநாள் தனது மேசையை ஒழுங்குபடுத்தினாள். அடுத்த நாள் நீண்ட நாட்களாக ஒத்திவைத்திருந்த வேலையைத் தொடங்கினாள்.
+
+ஒவ்வொரு நாளும் அவள் ஒரு சிறிய செயலை முடித்தாள். சில வாரங்களுக்குப் பிறகு, அவள் தொடங்கிய பல வேலைகள் முன்னேறியிருந்தன.
+
+மீரா ஒரு உண்மையைப் புரிந்துகொண்டாள்: சரியான நாளுக்காகக் காத்திருக்க வேண்டியதில்லை. இன்று கிடைத்த நேரத்தில் ஒரு நல்ல தொடக்கத்தைச் செய்யலாம்.</div>
+        <div class="moral"><b>Takeaway:</b> நாளை என்று தள்ளிப்போடாதே; இன்று ஒரு சிறிய படியை எடு.</div>
+        <div class="actions"><button class="listen" onclick="speakStory('story3')">▶ Listen in Tamil</button><button class="stop" onclick="stopVoice()">■ Stop</button></div><div class="hint">Tamil voice availability depends on your browser/device.</div>
+      </div>
+    </article>
   </div>
-
-  <section id="explore">
-    <div class="kicker">EXPLORE</div><h2>Grow in every direction.</h2>
-    <p class="muted">Three spaces. One place to learn, reflect and take your next step.</p>
-    <div class="cards">
-      <div class="card"><h3>Health &amp; Fitness</h3><p>Healthy habits, balance and wellbeing.</p></div>
-      <div class="card"><h3>Business &amp; Entrepreneurship</h3><p>Ideas, creativity and the journey of building.</p></div>
-      <div class="card"><h3>Daily Lifestyle</h3><p>Mindset, confidence and everyday inspiration.</p></div>
-    </div>
-  </section>
-
-  <section id="stories">
-    <div class="kicker">FEATURED STORY</div><h2>Small stories. Meaningful lessons.</h2>
-    <div class="story">
-      <div class="story-top"><span class="tag">HEALTH &amp; FITNESS · TAMIL STORY</span><button onclick="speakStory()">▶ Listen in Tamil</button></div>
-      <h3>The Secret of the Little Seed</h3>
-      <div class="story-text" id="storyText">ஒரு சிறிய விதையின் ரகசியம்
-
-மலைகளால் சூழப்பட்ட ஓர் அழகான கிராமத்தில் நிலா என்ற சிறுமி வாழ்ந்து வந்தாள். ஆரோக்கியமாக இருக்க வேண்டும் என்று அவளுக்கு ஆசை. ஆனால், ஒரு பழக்கத்தைத் தொடங்கினால் சில நாட்களிலேயே சோர்ந்து போய்விடுவாள்.
-
-ஒருநாள் அவளுடைய பாட்டி, ஒரு சிறிய விதையைக் கொடுத்து, “இதைக் கவனமாக மண்ணில் நட்டு, தினமும் கொஞ்சம் தண்ணீர் ஊற்று. ஒரே நாளில் பெரிய மரமாகிவிடும் என்று எதிர்பார்க்காதே,” என்றார்.
-
-நிலா விதையை நட்டு தினமும் தண்ணீர் ஊற்றினாள். சில நாட்கள் ஆகியும் மண்ணுக்கு மேலே எதுவும் தெரியவில்லை. “இது வளரவே இல்லையே!” என்று அவள் கவலைப்பட்டாள்.
-
-பாட்டி மெதுவாகச் சொன்னார்: “மண்ணுக்கு அடியில் முதலில் வேர்கள் வளர்கின்றன. வெளியே தெரியவில்லை என்பதற்காக வளர்ச்சி நடக்கவில்லை என்று அர்த்தமில்லை.”
-
-அந்த வார்த்தைகள் நிலாவுக்கு ஒரு புதிய புரிதலைத் தந்தன. அவள் தினமும் சிறிது நேரம் நடந்தாள், போதுமான ஓய்வு எடுத்தாள், உணவுப் பழக்கங்களில் சிறிய நல்ல மாற்றங்களைச் செய்தாள். ஒவ்வொரு நாளும் எல்லாம் சரியாக நடக்கவில்லை என்றாலும், மீண்டும் முயற்சி செய்தாள்.
-
-சில வாரங்களுக்குப் பிறகு, மண்ணிலிருந்து ஒரு பச்சை முளை எட்டிப் பார்த்தது. நிலா மகிழ்ச்சியுடன் பாட்டியிடம் ஓடினாள்.
-
-பாட்டி சிரித்தபடி, “பார்த்தாயா? சிறிய முயற்சிகள் அமைதியாக வளர்ந்து, ஒருநாள் அழகான மாற்றமாகத் தெரியும்,” என்றார்.
-
-**கற்றுக்கொள்ளும் பாடம்:** பெரிய மாற்றங்கள் சிறிய பழக்கங்களிலிருந்தே தொடங்குகின்றன. தினமும் எடுக்கும் ஒரு நல்ல சிறிய அடியும் முக்கியமானது.</div>
-    </div>
-  </section>
-  <section id="about"><div class="kicker">ABOUT GOALMAKER</div><h2>Grow with purpose.</h2><p class="muted">A place for stories, ideas and small steps that help you move forward.</p></section>
 </main>
-<footer>© GOALMAKER · Make it happen, one step at a time.</footer>
+<footer id="about"><strong>GOALMAKER</strong><br>Dream • Learn • Achieve<br><small>Small Stories. Big Changes.</small></footer>
 <script>
-function speakStory(){
- const text=document.getElementById('storyText').innerText;
- if(!('speechSynthesis' in window)){alert('Tamil voice playback is not supported in this browser.');return;}
- window.speechSynthesis.cancel();
+let tamilVoice=null;
+function loadTamilVoice(){if(!('speechSynthesis' in window))return;const voices=speechSynthesis.getVoices();tamilVoice=voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith('ta'))||null}
+if('speechSynthesis' in window){loadTamilVoice();speechSynthesis.onvoiceschanged=loadTamilVoice}
+function speakStory(id){
+ if(!('speechSynthesis' in window)){alert('Voice playback is not supported in this browser.');return}
+ speechSynthesis.cancel();
+ const text=document.getElementById(id).innerText;
  const utterance=new SpeechSynthesisUtterance(text);
- utterance.lang='ta-IN'; utterance.rate=0.9;
- window.speechSynthesis.speak(utterance);
+ utterance.lang='ta-IN';utterance.rate=0.88;utterance.pitch=1;
+ if(tamilVoice)utterance.voice=tamilVoice;
+ speechSynthesis.speak(utterance);
 }
+function stopVoice(){if('speechSynthesis' in window)speechSynthesis.cancel()}
 </script>
 </body>
 </html>
